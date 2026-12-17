@@ -1,0 +1,122 @@
+==============================================================================
+SOP Structure-Wave-SMC  |  EURUSDmicro  |  2026-12-03 02:00:00  |  bid 1.08429 ask 1.08445 spread 1.6 pips
+==============================================================================
+
+STEP 1 - TREND (market structure + Elliott)
+   W1: highs [1.17115]  lows [1.13531 , 1.08810]  -> range   BOS -  CHoCH -   ATR14 126.7 pips
+   D1: highs [1.12513 , 1.09927]  lows [1.08810 , 1.08315]  -> bearish (LH + LL)   BOS 1.08810  CHoCH 1.09927   ATR14 60.2 pips
+   H4: highs [1.09890 , 1.09255]  lows [1.08637 , 1.08315]  -> bearish (LH + LL)   BOS 1.08637  CHoCH 1.09255   ATR14 21.8 pips
+   H1: highs [1.08706 , 1.08621]  lows [1.08425 , 1.08315]  -> bearish (LH + LL)   BOS 1.08425  CHoCH 1.08621   ATR14 11.8 pips
+  Bias = D1 and H4 agree?  -> SELL
+  Elliott (H4): P0=1.09927  P1=1.09571  P2=1.09890  P3=1.08637  P4=1.09255  P5=1.08315*   (* = pending extreme)
+    wave lengths: i 35.6 pips, ii 31.9 pips, iii 125.3 pips, iv 61.8 pips, v 94.0 pips
+    Retracement% (ii) = |P2-P1| / |P1-P0| x 100 = |1.09890-1.09571| / |1.09571-1.09927| x 100 = 31.9/35.6 x 100 = 89.6%
+    [PASS] R0 iii beyond end of i: P3 1.08637 vs P1 1.09571
+    [PASS] R1 ii < 100% of i: ii = 89.6% of i
+    [PASS] R2 iii not shortest: iii 0.01253 >= i 0.00356
+    [PASS] R3 iv outside i territory: P4 1.09255 vs end of i P1 1.09571
+    state: wave v in progress; invalidation 1.09571; sharp ii (90%) -> expect sideways iv
+    wave-iv zone = P3 + (23.6..50%) x (P2-P3) = 1.08637 + (0.236..0.5) x +125.3 pips = 1.08933 - 1.09264
+    wave-v: v=i -> 1.08899;  v=0.618x(P0->P3) -> 1.08458
+    higher degree (D1) wave-1 extensions from wave-2 end: 1.618 -> 1.10215, 2 -> 1.09673, 2.618 -> 1.08795
+  >> Step 1 PASS: bias SELL; Elliott wave v in progress; invalidation 1.09571
+
+STEP 2 - SUPPORT / RESISTANCE BY CONFLUENCE
+  H4 resistance TL: m = (P2-P1)/bars = (1.09255-1.09890)/17 = -3.74 pips/bar; TL_now = P2 + m x n = 1.09255 + -3.74 x 9 = 1.08919  touches 2
+  H4 support TL: m = (P2-P1)/bars = (1.08637-1.09571)/15 = -6.23 pips/bar; TL_now = P2 + m x n = 1.08637 + -6.23 x 14 = 1.07765  touches 2
+  SnD zones: 37 found, 17 unbroken
+    H4 supply RBD  proximal 1.08871  distal 1.08969  fresh
+    H4 supply DBD  proximal 1.09369  distal 1.09374  fresh
+    H4 supply DBD  proximal 1.09498  distal 1.09705  fresh
+    D1 supply RBD  proximal 1.09686  distal 1.09890  fresh
+    H4 supply RBD  proximal 1.09723  distal 1.09863  fresh
+    H4 supply DBD  proximal 1.12095  distal 1.12345  tested (1 touches)
+  Zones (levels within 8 pips merged; score = number of methods, max 6):
+   BEST R6  1.09498-1.09705 (20.7p) score 5  [Elliott, Fibonacci, Round, SBR, SnD]
+          - SnD       H4 supply DBD (fresh)
+          - Round     round 1.0950
+          - Fibonacci D1 38.2% retr 1.08810->1.09927
+          - SBR       H4 SBR (old low 1.09571)
+          - Elliott   EW invalidation
+          - Fibonacci D1 23.6% retr 1.08810->1.09927
+          - Elliott   EW higher-degree 2 ext
+        R5  1.09313-1.09380 ( 6.7p) score 3  [Fibonacci, SBR, SnD]
+        R4  1.08933-1.09264 (33.1p) score 3  [Elliott, Fibonacci, Round]
+   BEST R3  1.08810-1.09018 (20.8p) score 5  [Elliott, Fibonacci, SBR, SnD, Trendline]
+          - SBR       D1 SBR (old low 1.08810)
+          - SnD       H4 supply RBD (fresh)
+          - Fibonacci H4 61.8% retr 1.08637->1.09255
+          - Elliott   EW v = i
+          - Trendline H4 resistance TL
+        R2  1.08637-1.08795 (15.8p) score 3  [Elliott, Fibonacci, SBR]
+        R1  1.08458-1.08506 ( 4.8p) score 3  [Elliott, Fibonacci, Round]
+   ---- price 1.08437 ----
+        S1  1.08255-1.08255 ( 0.0p) score 1  [Fibonacci]
+        S2  1.08120-1.08120 ( 0.0p) score 1  [Fibonacci]
+        S3  1.08000-1.08000 ( 0.0p) score 1  [Round]
+        S4  1.07765-1.07765 ( 0.0p) score 1  [Trendline]
+        S5  1.07500-1.07500 ( 0.0p) score 1  [Round]
+        S6  1.07000-1.07000 ( 0.0p) score 1  [Round]
+  >> Step 2 PASS: 2 key R / 0 key S zones; no opposite key zone
+
+STEP 3 - MOMENTUM SCORECARD (H4 weight 2, H1 weight 1)
+  H4 big candles (body >= 2 x avg20) over 42 bars: sellers 71.2 pips / buyers 75.2 pips = ratio 0.95; traps 2
+  H1 big candles (body >= 2 x avg20) over 24 bars: sellers 40.3 pips / buyers 24.3 pips = ratio 1.66; traps 2
+  H4 leg speed: last leg 61.8p / 5 bars = 12.36 p/bar; current 94.0p / 7 = 13.43 p/bar; retrace 152% -> impulsive
+  H1 leg speed: last leg 19.6p / 1 bars = 19.60 p/bar; current 30.6p / 2 = 15.30 p/bar; retrace 156% -> corrective
+  Dealing range 1.08315-1.09255: EQ = (H+L)/2 = 1.08785; OTE 62%-79% = 1.08898-1.09058; price at 13.0%
+  H4 order block: bearish 1.08857-1.09197 (distal 1.09197)
+  Unfilled FVGs: 19 -> H1 bear 1.09102-1.09164, H1 bear 1.08966-1.09076, H1 bear 1.08841-1.08939, H1 bear 1.08757-1.08835, H1 bear 1.08445-1.08470
+  Resting liquidity: H1 BSL 1.16598, H1 BSL 1.16153, H1 BSL 1.14110, H1 BSL 1.13912, H1 BSL 1.10058, H1 BSL 1.09255
+  Votes:
+    H4  w2 structure         seller   bearish (LH + LL)
+    H4  w2 big candles       buyer    sellers 71 pips (2) vs buyers 75 (2)
+    H4  w2 trap              seller   2 counter-trend big candle(s) fully retraced
+    H4  w2 leg speed         seller   last leg 12.4 vs current 13.4 pips/bar
+    H4  w2 range breakout    seller   box 1.09425-1.09890 -> broke down
+    H4  w2 Wyckoff           seller   buying climax; exhaustion (no demand); buying climax
+    H4  w2 FVG displacement  seller   7 bearish vs 4 bullish FVGs
+    H1  w1 structure         seller   bearish (LH + LL)
+    H1  w1 big candles       seller   sellers 40 pips (2) vs buyers 24 (2)
+    H1  w1 trap              seller   2 counter-trend big candle(s) fully retraced
+    H1  w1 leg speed         buyer    last leg 19.6 vs current 15.3 pips/bar
+    H1  w1 range breakout    seller   box 1.08511-1.08757 -> broke down
+    H1  w1 Wyckoff           buyer    selling climax; selling climax
+    H1  w1 FVG displacement  neutral  1 bearish vs 1 bullish FVGs
+    H4  w2 order block       seller   bearish OB 1.08857-1.09197
+    H4  w2 premium/discount  buyer    price at 13% of 1.08315-1.09255
+  Seller% = sum seller / (sum seller + sum buyer) x 100 = 18 / (18 + 6) x 100 = 75.0%
+  Buyer%  = 6 / (18 + 6) x 100 = 25.0%   (need >= 60% with bias)
+  >> Step 3 PASS: Seller 18 pts / Buyer 6 pts -> Seller% 75, Buyer% 25
+
+STEP 4 - ENTRY
+  Plan A - pullback into supply  (available)
+    [ ] 1 price inside OTE 62-79%: OTE 1.08898-1.09058; price 1.08437 = 13.0% of range
+    [x] 2 OTE overlaps key zone (>=4): R3 score 5 1.08810-1.09018 [Elliott, Fibonacci, SBR, SnD, Trendline]
+    [ ] 3 premium (above EQ): EQ 1.08785
+    [x] 4 inside Elliott invalidation: invalidation 1.09571
+    [ ] 5 opposite liquidity swept: no buy-side liquidity swept in the last 6 H1 bars
+    entry area 1.08898-1.09018; orders 1.08898, 1.08958, 1.09018; average 1.08958
+    SL 1.09243  <- H4 OB distal 1.09197 + buffer 4.6 pips (incl. spread 1.6)
+    TP1 1.08835 <- H1 unfilled FVG 1.08757-1.08835  (close 50%, SL to breakeven)
+    TP2 1.08637 <- H4 swing low 1.08637 (liquidity)  (close 30%)
+    TP3 1.08458 <- wave-v projection(s) 1.08458
+    RR = |Entry-TP2| / |SL-Entry| = 32.1 / 28.5 = 1.13  (need >= 2)
+  Plan B - breakdown  (not available)
+    [ ] 1 H1 close through structure: no H1 close through structure yet
+  Triggers (last closed M15/M5 bars): none
+  >> Step 4 FAIL: Plan A - pullback into supply: not armed; trigger no; RR(TP2) 1.13; spread 1.6 pips
+
+STEP 5 - SIZING AND ACCOUNT GUARD
+  Lots = Equity x Risk% / (SL pips x pip value) = 106.39 x 2% / (28.5 x 0.1000) = 2.13 / 2.8510 = 0.7463 -> 0.74 lots (risk 2.11)
+  Guard: simulate price -> new SL 1.09243
+    NEW        sell 0.74 @ 1.08958 to SL 1.09243                    dP/L     -2.11  margin     0.81
+    projected equity = 106.39 -2.11 = 104.28
+    projected margin level = 104.28 / 0.81 x 100 = 12933%  (floor 60%)
+    open risk = 2.11 = 1.98% of equity (max 6%)
+    result: PASS
+  >> Step 5 PASS: lots 0.74; guard PASS
+
+------------------------------------------------------------------------------
+VERDICT: WAIT - Step 4: Plan A - pullback into supply: not armed; trigger no; RR(TP2) 1.13; spread 1.6 pips
+------------------------------------------------------------------------------

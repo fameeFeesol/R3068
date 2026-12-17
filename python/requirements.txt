@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+MetaTrader5; platform_system == "Windows"
+pytest
